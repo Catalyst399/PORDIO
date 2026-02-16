@@ -1,0 +1,46 @@
+{
+  "album": {
+    "title": "Phoenix Rising",
+    "genre": "Afro Neo-Soul",
+    "releaseDate": "February 5, 2026",
+    "coverImage": "/src/assets/album-cover.jpeg",
+    "backgroundTile": "/src/assets/background-tile.jpg"
+  },
+  "artist": {
+    "name": "Moses",
+    "image": "/src/assets/artist.jpeg",
+    "biography": "Moses is an Afrobeat artist known for blending soulful melodies with spiritual undertones and modern rhythms. His music reflects growth, resilience, and self-discovery, often drawing inspiration from personal experiences and African roots. With Phoenix Rising, Moses explores themes of purpose, peace, and inner strength, delivering soundscapes that feel both intimate and uplifting."
+  },
+  "tracks": [
+    {
+      "id": 1,
+      "title": "Incantations",
+      "file": "/src/assets/Moses-Incantations.mp3.mpeg",
+      "duration": "3:12"
+    },
+    {
+      "id": 2,
+      "title": "Moses",
+      "file": "/src/assets/Moses-Moses.mp3.mpeg",
+      "duration": "2:58"
+    },
+    {
+      "id": 3,
+      "title": "No Stress",
+      "file": "/src/assets/Moses-No stress.mp3.mpeg",
+      "duration": "3:05"
+    },
+    {
+      "id": 4,
+      "title": "Spiritual",
+      "file": "/src/assets/Moses-Spiritual.mp3.mpeg",
+      "duration": "3:40"
+    },
+    {
+      "id": 5,
+      "title": "Story OML",
+      "file": "/src/assets/Moses-Story OML.wav",
+      "duration": "4:01"
+    }
+  ]
+}
